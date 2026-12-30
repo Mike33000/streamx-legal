@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="sample.apple.hls" group-title="Flux Publics Test",Apple BipBop HLS (Direct Test)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 tvg-id="sample.mux.hls" group-title="Flux Publics Test",Mux Test Stream HD (Direct Test)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 group-title="VOD Open Source",Big Buck Bunny (Blender Foundation)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 group-title="VOD Open Source",Sintel (Blender Foundation)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 group-title="VOD Open Source",Tears of Steel (Blender Foundation)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+#EXTINF:-1 group-title="VOD Open Source",Elephants Dream (Blender Foundation)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
